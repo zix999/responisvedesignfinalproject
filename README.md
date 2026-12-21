@@ -4,7 +4,7 @@ A responsive, mobile-first portfolio: a main page with three case-study cards, a
 
 ## How to view
 
-No build step. Open `index.html` in a browser (or serve the folder, e.g. `python3 -m http.server`). Live version: GitHub Pages, branch `main`, folder `/ (root)`.
+Open `index.html` in a browser or go to actions and GitHub Pages
 
 ```
 index.html          main page (hero, cases, about me)
@@ -24,7 +24,7 @@ assets/fonts/       Martel Bold
 | `min-width: 1921px` | Ultrawide screens: the page stays 1920px wide, centred, with an outline on both sides. |
 | container query, card under 260px | A card reacts to its own width: smaller title, full-width button. |
 
-Breakpoints come from content, not from device names.
+Breakpoints come from content and not from device names.
 
 ## Techniques
 
